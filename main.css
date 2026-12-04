@@ -48,13 +48,14 @@ table.table td { background-color: var(--ack-tab-background-color); }
 
 a { color:var(--ack-link-color); text-decoration: none; }
 a:hover { color: var(--ack-link-color-hover); text-decoration: underline; }
-div.link { display: inline; }
+div.link, span.hdr { display: inline-block; }
 a.url { margin: 3px; }
 a.icon { padding-left: 1.5em; background-size: 1em 1em; background-position: left center; background-repeat: no-repeat; }
 div.link a.icon { margin-left: 3px; }
 div.link:first-child a.icon { margin-left: 0; }
 div.link:before { content: " | "; }
-div.link:first-child:before { content: ""; }
+div.link:first-of-type:before { content: ""; }
+span.hdr { /*font-weight: bold;*/ font-style: italic; min-width: 4em; text-align: right; }
 
 div.floaty { display: inline-block; min-width: 30%; margin: auto 20px; vertical-align: top; }
 section.navSearches { border-bottom:solid 1px var(--ack-tab-border-color); }
