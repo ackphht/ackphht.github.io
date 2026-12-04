@@ -1029,9 +1029,9 @@
 	},
 	{
 		"Name": "iDrive",
-		"Version": "7.0.1.24",
+		"Version": "7.0.1.25",
 		"Type": "inno",
-		"UrlX8632": "https://static.idriveonlinebackup.com/downloads/112626/IDriveWinSetup.exe",
+		"UrlX8632": "https://static.idriveonlinebackup.com/downloads/120426/IDriveWinSetup.exe",
 		"InstallerArguments": "/SP- /SILENT /NORESTART",
 		"AppPage": "https://www.idrive.com/online-backup-download",
 		"ReleaseNotes": "https://www.idrive.com/release-info",
@@ -1890,6 +1890,7 @@
 		"UrlX8632": "https://github.com/QL-Win/QuickLook/releases/download/{{ver}}/QuickLook-{{ver}}.msi",
 		"HashX8632": "sha256:cce9ce043addff4c3c2d74a3a0a4524fb884d41c32ff7c870739b6495ce52db5",
 		"InstallerArguments": "-passive -norestart",
+		"AppPage": "https://quicklookapp.vercel.app/",
 		"Notes": "is available in winget, but their configuration seems broken: no updates are ever detected (https://github.com/microsoft/winget-cli/issues/5654),\n    think in this case because QuickLook's ProductCode gets changed every time ??\nplugins: https://github.com/QL-Win/QuickLook/wiki/Available-Plugins\nstores config data, user installed plugins in %APPDATA%\\pooi.moe\\QuickLook\\",
 		"WingetId": "QL-Win.QuickLook",
 		"RepoId": "QL-Win/QuickLook"
@@ -2440,10 +2441,10 @@
 	},
 	{
 		"Name": "Ventoy",
-		"Version": "1.1.18",
+		"Version": "1.1.19",
 		"Type": "zip",
 		"UrlX8632": "https://github.com/ventoy/Ventoy/releases/download/v{{version}}/ventoy-{{version}}-windows.zip",
-		"HashX8632": "sha256:082c478e8c432e1ac653899fcf50e3a4077a2851bc6112b5ddd30545962164a9",
+		"HashX8632": "sha256:08c5b2ffabcb81da89eb24fc3607842cb58ada3ee67579f16682208aef685b00",
 		"AppPage": "https://www.ventoy.net/en/download.html",
 		"Notes": "winget does have it and it's a portable install, but it has \"ArchiveBinariesDependOnPath: true\", so it would add another folder to path, and ugh",
 		"WingetId": "Ventoy.Ventoy",
