@@ -2263,6 +2263,17 @@
 		"AuthenticodeSignedBy": "2BrightSparks Pte. Ltd."
 	},
 	{
+		"Name": "SynologyDriveClient",
+		"Version": "0.0.0",
+		"Type": "msi",
+		"AppPage": "https://www.synology.com/en-us/dsm/feature/drive",
+		"ReleaseNotes": "https://synology.com/releaseNote/SynologyDriveClient",
+		"Notes": "Synology says version is 4.x, while winget's externally calls it 8.x but it's downloading the 4.x, so ???",
+		"PreferWinget": true,
+		"WingetId": "Synology.DriveClient",
+		"WingetInstallerType": "msi"
+	},
+	{
 		"Name": "TeraCopy",
 		"Version": "4.0.5",
 		"Type": "exe",
