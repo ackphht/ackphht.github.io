@@ -102,10 +102,10 @@
 	},
 	{
 		"Name": "AutoHotkey",
-		"Version": "2.0.33",
+		"Version": "2.0.34",
 		"Type": "exe",
 		"UrlX8632": "https://github.com/AutoHotkey/AutoHotkey/releases/download/v{{version}}/AutoHotkey_{{version}}_setup.exe",
-		"HashX8632": "sha256:1c732251b7fa979f243b49223c1fbde510ebce4c2ec54e0f85fb1625368095d8",
+		"HashX8632": "sha256:68f4de71e14841972faa9589fd1b9666eaf1d6922a80e9ee11e2c678728351a6",
 		"PreInstallMessage": "about to install AutoHotkey: if it's running already, you'll need to stop it",
 		"PostInstallMessage": "done installing AutoHotkey: can restart it now",
 		"InstallerArguments": "/installto \"%LocalAppData%\\Programs\\AutoHotkey\" /silent",
