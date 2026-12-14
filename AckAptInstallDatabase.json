@@ -2667,7 +2667,7 @@
 	},
 	{
 		"Name": "WinRAR",
-		"Version": "7.23",
+		"Version": "7.30",
 		"Type": "exe",
 		"UrlX8664": "https://www.rarlab.com/rar/winrar-x64-{{ver_maj}}{{ver_min}}.exe",
 		"AppPage": "https://www.rarlab.com",
