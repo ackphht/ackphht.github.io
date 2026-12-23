@@ -718,7 +718,7 @@
 	},
 	{
 		"Name": "foobar2000Encoders",
-		"Version": "2026.12.18",
+		"Version": "2026.12.23",
 		"UrlX8632": "https://www.foobar2000.org/downloads/Free_Encoder_Pack-{{ver_maj}}-{{ver_min:00}}-{{ver_bld:00}}.exe",
 		"UseX86OnArm": true,
 		"AppPage": "https://www.foobar2000.org/encoderpack",
@@ -1234,10 +1234,10 @@
 	},
 	{
 		"Name": "KMyMoney",
-		"Version": "5.2.6359",
+		"Version": "5.2.6393",
 		"Type": "nsis",
 		"UrlX8664": "https://cdn.kde.org/ci-builds/office/kmymoney/{{ver_maj}}.{{ver_min}}/windows/kmymoney-{{ver_maj}}.{{ver_min}}-{{ver_bld}}-windows-cl-msvc2026-x86_64.exe",
-		"HashX8664": "sha256:e6acca4407b49bbb301dccc92faeb3787812b0e89200eb8e72e0ae90c46532a8",
+		"HashX8664": "sha256:c7e297bed8a62db81103711cc4b7c6a79adca637d41cc2241aa3ec1cec1118d7",
 		"InstallerArguments": "/CURRENTUSER",
 		"AppPage": "https://kmymoney.org/",
 		"Notes": "gitlab(?) repo: https://invent.kde.org/office/kmymoney\nmain download page: https://kmymoney.org/windows.html\nstable-ish downloads: https://cdn.kde.org/ci-builds/office/kmymoney/ [https://cdn.kde.org/ci-builds/office/kmymoney/5.2/windows/]",
@@ -1573,10 +1573,10 @@
 	},
 	{
 		"Name": "NirLauncher",
-		"Version": "1.30.27",
+		"Version": "1.30.28",
 		"Type": "download",
 		"UrlX8632": "https://download.nirsoft.net/nirsoft_package_enc_{{version}}.zip",
-		"HashX8632": "sha256:cd1c69778f3503b799c3ac68ab5f88f6aa38bf52944c4e5401a435b4b4e8ad06",
+		"HashX8632": "sha256:fc307412b28fbe96d48f2bb6c3d195a6c3fd45c667b40f71ba25aab204d66db7",
 		"PostInstallMessage": "1) DO NOT copy the NirLauncher.cfg\n2) pw for the zip file is \"nirsoft9876$\"\n3) and don't forget to copy the files carefully so AntiVirus doesn't stupidly freak out",
 		"HeadersToAdd": "Referer: https://launcher.nirsoft.net/downloads/index.html",
 		"AppPage": "https://launcher.nirsoft.net/downloads/index.html"
