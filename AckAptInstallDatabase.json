@@ -1,12 +1,12 @@
 [
 	{
 		"Name": "7zip",
-		"Version": "26.06",
+		"Version": "26.07",
 		"Type": "nsis",
 		"UrlX8664": "https://github.com/ip7z/7zip/releases/download/{{ver}}/7z{{ver_maj}}{{ver_min:00}}-x64.exe",
 		"UrlArm64": "https://github.com/ip7z/7zip/releases/download/{{ver}}/7z{{ver_maj}}{{ver_min:00}}-arm64.exe",
-		"HashX8664": "sha256:9b697f65ecc2d9b0152f5ee96d72dde522a7827690349d9307935dacf40f42ec",
-		"HashArm64": "sha256:036a00d478ef81f4b4b85fb37b0f934d558341f3f51aa7d36d2a26454740e625",
+		"HashX8664": "sha256:8e060d5a418d7f546bfe731676c8eccf7955f529f17b15a33bf4059200c37e49",
+		"HashArm64": "sha256:bec93af5b000d67803afe3190fff6d4194132fadd77aaf1719eeedbd86b54178",
 		"PreInstallMessage": "installing 7Zip: should probably kill explorer.exe now",
 		"PostInstallMessage": "done installing 7Zip: can restart explorer.exe now, if necessary",
 		"InstallerArguments": "/S",
@@ -1235,10 +1235,10 @@
 	},
 	{
 		"Name": "KMyMoney",
-		"Version": "5.2.6393",
+		"Version": "5.2.6416",
 		"Type": "nsis",
 		"UrlX8664": "https://cdn.kde.org/ci-builds/office/kmymoney/{{ver_maj}}.{{ver_min}}/windows/kmymoney-{{ver_maj}}.{{ver_min}}-{{ver_bld}}-windows-cl-msvc2026-x86_64.exe",
-		"HashX8664": "sha256:c7e297bed8a62db81103711cc4b7c6a79adca637d41cc2241aa3ec1cec1118d7",
+		"HashX8664": "sha256:9c403da07b908fb87ad6f9bf9a8c7cafd4411109f71dada5c73716a34a98ce92",
 		"InstallerArguments": "/CURRENTUSER",
 		"AppPage": "https://kmymoney.org/",
 		"Notes": "gitlab(?) repo: https://invent.kde.org/office/kmymoney\nmain download page: https://kmymoney.org/windows.html\nstable-ish downloads: https://cdn.kde.org/ci-builds/office/kmymoney/ [https://cdn.kde.org/ci-builds/office/kmymoney/5.2/windows/]",
